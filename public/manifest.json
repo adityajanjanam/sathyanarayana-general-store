@@ -1,0 +1,30 @@
+{
+  "short_name": "SGS Store",
+  "name": "Sathyanarayana General Store",
+  "description": "Trusted local store in Thotavaripalem for groceries, fresh vegetables, repair services, and daily essentials.",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0f766e",
+  "background_color": "#ffffff",
+  "categories": ["shopping", "business", "food"]
+}

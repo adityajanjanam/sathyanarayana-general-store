@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Google Pay">
+  <rect width="128" height="128" rx="26" fill="#FFFFFF"/>
+  <g transform="translate(18 20)">
+    <rect x="0" y="22" width="42" height="42" rx="12" fill="#4285F4" transform="rotate(15 21 43)"/>
+    <rect x="26" y="14" width="42" height="42" rx="12" fill="#34A853" transform="rotate(15 47 35)"/>
+    <rect x="44" y="30" width="42" height="42" rx="12" fill="#EA4335" transform="rotate(15 65 51)"/>
+    <rect x="24" y="40" width="42" height="42" rx="12" fill="#FBBC05" transform="rotate(15 45 61)"/>
+  </g>
+</svg>

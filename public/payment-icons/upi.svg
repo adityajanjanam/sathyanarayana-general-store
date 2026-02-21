@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="All UPI Apps">
+  <rect width="128" height="128" rx="26" fill="#F2F3F5"/>
+  <text x="48" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#6B6D73">UPI</text>
+  <polygon points="88,36 108,64 88,92" fill="#F58220"/>
+  <polygon points="96,36 116,64 96,92" fill="#009B5A"/>
+</svg>

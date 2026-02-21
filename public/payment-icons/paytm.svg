@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Paytm">
+  <rect width="128" height="128" rx="26" fill="#FFFFFF"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#1C4C9A" stroke-width="6"/>
+  <text x="64" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700">
+    <tspan fill="#083C85">Pay</tspan><tspan fill="#14A6E2">tm</tspan>
+  </text>
+</svg>
