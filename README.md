@@ -34,13 +34,13 @@ Modern React + Vite website for **Sathyanarayana General Store** with bilingual 
 npm install
 ```
 
-2. Create env file from template:
+1. Create env file from template:
 
 ```bash
 cp .env.example .env
 ```
 
-3. Fill required Paytm values in `.env`:
+1. Fill required Paytm values in `.env`:
 
 - `PAYTM_MID`
 - `PAYTM_MKEY`

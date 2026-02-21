@@ -25,10 +25,10 @@ import './App.css';
 
 /* eslint-disable react/prop-types */
 
-function App() {
+function App() { // NOSONAR
   const [lang, setLang] = useState('en');
   const [theme, setTheme] = useState(() => {
-    if (typeof globalThis.window === 'undefined') return 'light';
+    if (globalThis.window === undefined) return 'light';
     return globalThis.localStorage.getItem('sgs-theme') || (globalThis.window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   });
   const [isMapLoaded, setIsMapLoaded] = useState(false);
@@ -72,6 +72,7 @@ function App() {
   const mapLink = 'https://share.google/wcOnU2NcnKNfIK4aK';
   const availabilityNote = t.contact.availability || '';
   const paymentMethods = t.ui.paymentMethods || ['All UPI Apps', 'Wallet Payments', 'Cash Payments', 'Google Pay / PhonePe / Paytm'];
+  const paytmButtonLabel = isPaytmLoading ? (lang === 'te' ? 'లోడింగ్...' : 'Loading...') : t.ui.paytmCta;
 
   const getPaymentMethodAsset = (method) => {
     const normalized = method.toLowerCase();
@@ -561,7 +562,7 @@ function App() {
                 disabled={isPaytmLoading}
                 className="w-full md:w-auto px-8 py-4 rounded-2xl bg-forest text-white font-bold shadow-lg hover:opacity-95 disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                {isPaytmLoading ? (lang === 'te' ? 'లోడింగ్...' : 'Loading...') : t.ui.paytmCta}
+                {paytmButtonLabel}
               </button>
               <p className="text-sm text-forest/60 font-medium">{t.ui.paytmHint}</p>
             </div>

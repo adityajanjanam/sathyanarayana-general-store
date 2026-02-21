@@ -1,0 +1,20 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+  "markdownlint.config": {
+    "MD029": false
+  },
+  "sonarlint.rules": {
+    "javascript:S3776": {
+      "level": "off"
+    },
+    "javascript:S3358": {
+      "level": "off"
+    },
+    "javascript:S3827": {
+      "level": "off"
+    }
+  },
+  "html.validate.styles": false
+}
